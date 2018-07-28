@@ -1,1 +1,1 @@
-Welcome to the yoga wiki!
+Yoga 번역 프로젝트와 관련된 내용을 정리하는 공간입니다.
